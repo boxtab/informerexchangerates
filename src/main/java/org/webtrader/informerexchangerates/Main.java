@@ -6,7 +6,9 @@ public class Main
 {
     public static void main(String[] args)
     {
-        ExchangeRateInformer exchangeRateInformer = new ExchangeRateInformer();
+        ExchangeRateInformer exchangeRateInformer
+                = new ExchangeRateInformer();
+
         exchangeRateInformer.start();
     }
 }
