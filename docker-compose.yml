@@ -1,0 +1,20 @@
+version: '3.5'
+
+networks:
+  WebTrader:
+    driver: bridge
+    name: platform_WebTrader
+
+services:
+
+  informerexchangerates:
+    container_name: informerexchangerates
+    image: openjdk:17
+    ports:
+      - 55010:55010
+    networks:
+     - WebTrader
+    working_dir: /home
+    volumes:
+      - ./:/home
+    command: "java -jar ./out/artifacts/InformerExchangeRates_jar/InformerExchangeRates.jar"
